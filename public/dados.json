@@ -1,65 +1,57 @@
 {
-  "atualizado_em": "2026-12-05T16:42:53-03:00",
+  "atualizado_em": "2026-12-06T16:39:06-03:00",
   "moeda": "BRL",
-  "embarque": "2026-12-29T14:15:00-03:00",
+  "embarque": "2026-12-29T01:20:00-03:00",
   "reveillon": "2026-12-31T23:59:00-03:00",
   "atual": {
-    "preco": 1714.0,
+    "preco": 1733.0,
     "moeda": "BRL",
     "destino": "MGF",
     "ida": {
       "data": "2026-12-29",
-      "partida": "14:15",
+      "partida": "01:20",
       "chegada": "21:10",
       "chega_em": "2026-12-29",
       "cia": "Gol Transportes Aéreos",
-      "voo": "G3 1123",
-      "paradas": 1,
-      "duracao": 415
+      "voo": "G3 9100",
+      "paradas": 2,
+      "duracao": 1190
     },
     "volta": {
-      "data": "2027-01-02",
-      "partida": "17:55",
-      "chegada": "00:20",
-      "chega_em": "2027-01-03",
+      "data": "2027-01-04",
+      "partida": "07:10",
+      "chegada": "15:40",
+      "chega_em": "2027-01-04",
       "cia": "LATAM Chile",
-      "voo": "LA 3217",
+      "voo": "LA 3531",
       "paradas": 1,
-      "duracao": 385
+      "duracao": 510
     },
-    "link": "https://www.google.com/travel/flights?q=Flights%20to%20MGF%20from%20POA%20on%202026-12-29%20through%202027-01-02"
+    "link": "https://www.google.com/travel/flights?q=Flights%20to%20MGF%20from%20POA%20on%202026-12-29%20through%202027-01-04"
   },
   "combinacoes": [
     {
       "destino": "MGF",
       "ida": "2026-12-29",
-      "volta": "2027-01-02",
-      "paradas": 1,
-      "preco": 1714.0,
-      "dias": 4
-    },
-    {
-      "destino": "MGF",
-      "ida": "2026-12-30",
-      "volta": "2027-01-02",
-      "paradas": 1,
-      "preco": 1714.0,
-      "dias": 3
-    },
-    {
-      "destino": "MGF",
-      "ida": "2026-12-29",
       "volta": "2027-01-04",
-      "paradas": 1,
-      "preco": 1819.0,
+      "paradas": 2,
+      "preco": 1733.0,
       "dias": 6
     },
     {
       "destino": "MGF",
+      "ida": "2026-12-29",
+      "volta": "2027-01-03",
+      "paradas": 2,
+      "preco": 1733.0,
+      "dias": 5
+    },
+    {
+      "destino": "MGF",
       "ida": "2026-12-30",
       "volta": "2027-01-04",
       "paradas": 1,
-      "preco": 1819.0,
+      "preco": 1733.0,
       "dias": 5
     },
     {
@@ -67,8 +59,40 @@
       "ida": "2026-12-30",
       "volta": "2027-01-03",
       "paradas": 1,
-      "preco": 1819.0,
+      "preco": 1733.0,
       "dias": 4
+    },
+    {
+      "destino": "MGF",
+      "ida": "2026-12-29",
+      "volta": "2027-01-02",
+      "paradas": 2,
+      "preco": 1817.0,
+      "dias": 4
+    },
+    {
+      "destino": "MGF",
+      "ida": "2026-12-29",
+      "volta": "2027-01-01",
+      "paradas": 2,
+      "preco": 1817.0,
+      "dias": 3
+    },
+    {
+      "destino": "MGF",
+      "ida": "2026-12-30",
+      "volta": "2027-01-02",
+      "paradas": 2,
+      "preco": 1849.0,
+      "dias": 3
+    },
+    {
+      "destino": "MGF",
+      "ida": "2026-12-30",
+      "volta": "2027-01-01",
+      "paradas": 1,
+      "preco": 1849.0,
+      "dias": 2
     },
     {
       "destino": "MGF",
@@ -80,26 +104,26 @@
     },
     {
       "destino": "MGF",
-      "ida": "2026-12-29",
-      "volta": "2027-01-01",
+      "ida": "2026-12-28",
+      "volta": "2027-01-03",
       "paradas": 1,
-      "preco": 1936.0,
-      "dias": 3
+      "preco": 1872.0,
+      "dias": 6
     },
     {
       "destino": "MGF",
-      "ida": "2026-12-30",
-      "volta": "2027-01-01",
-      "paradas": 1,
-      "preco": 1936.0,
-      "dias": 2
+      "ida": "2026-12-28",
+      "volta": "2027-01-02",
+      "paradas": 2,
+      "preco": 2018.0,
+      "dias": 5
     },
     {
       "destino": "MGF",
       "ida": "2026-12-28",
       "volta": "2027-01-01",
       "paradas": 1,
-      "preco": 1975.0,
+      "preco": 2018.0,
       "dias": 4
     }
   ],
@@ -118,15 +142,15 @@
   },
   "resumo": {
     "menor": 0.0,
-    "maior": 1714.0,
-    "media": 1320.05,
-    "leituras": 19,
+    "maior": 1733.0,
+    "media": 1340.7,
+    "leituras": 20,
     "menor_em": "2026-11-25"
   },
   "veredicto": {
     "codigo": "esperar",
     "titulo": "Esperar",
-    "nota": "acima da média. Já caiu mais barato que isso em 18 das leituras."
+    "nota": "acima da média. Já caiu mais barato que isso em 19 das leituras."
   },
   "historico": [
     {
@@ -204,6 +228,10 @@
     {
       "data": "2026-12-05",
       "preco": 1714.0
+    },
+    {
+      "data": "2026-12-06",
+      "preco": 1733.0
     }
   ]
 }
