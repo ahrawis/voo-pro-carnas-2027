@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-12-22T15:29:09-03:00",
+  "atualizado_em": "2026-12-23T15:22:55-03:00",
   "moeda": "BRL",
-  "embarque": "2026-12-30T10:35:00-03:00",
+  "embarque": "2026-12-30T21:15:00-03:00",
   "reveillon": "2026-12-31T23:59:00-03:00",
   "atual": {
     "preco": 4862.0,
@@ -9,13 +9,13 @@
     "destino": "MGF",
     "ida": {
       "data": "2026-12-30",
-      "partida": "10:35",
+      "partida": "21:15",
       "chegada": "14:25",
-      "chega_em": "2026-12-30",
+      "chega_em": "2026-12-31",
       "cia": "Gol Transportes Aéreos",
-      "voo": "G3 1277",
-      "paradas": 1,
-      "duracao": 230
+      "voo": "G3 2091",
+      "paradas": 3,
+      "duracao": 1030
     },
     "volta": {
       "data": "2027-01-03",
@@ -34,17 +34,9 @@
       "destino": "MGF",
       "ida": "2026-12-30",
       "volta": "2027-01-03",
-      "paradas": 1,
+      "paradas": 3,
       "preco": 4862.0,
       "dias": 4
-    },
-    {
-      "destino": "MGF",
-      "ida": "2026-12-29",
-      "volta": "2027-01-01",
-      "paradas": 1,
-      "preco": 4862.0,
-      "dias": 3
     },
     {
       "destino": "MGF",
@@ -53,14 +45,6 @@
       "paradas": 2,
       "preco": 4862.0,
       "dias": 3
-    },
-    {
-      "destino": "MGF",
-      "ida": "2026-12-30",
-      "volta": "2027-01-01",
-      "paradas": 1,
-      "preco": 4862.0,
-      "dias": 2
     },
     {
       "destino": "MGF",
@@ -80,18 +64,26 @@
     },
     {
       "destino": "MGF",
-      "ida": "2026-12-29",
+      "ida": "2026-12-28",
       "volta": "2027-01-02",
       "paradas": 2,
       "preco": 5172.0,
+      "dias": 5
+    },
+    {
+      "destino": "MGF",
+      "ida": "2026-12-28",
+      "volta": "2027-01-01",
+      "paradas": 1,
+      "preco": 5694.0,
       "dias": 4
     },
     {
       "destino": "MGF",
-      "ida": "2026-12-30",
-      "volta": "2027-01-04",
+      "ida": "2026-12-29",
+      "volta": "2027-01-03",
       "paradas": 1,
-      "preco": 5584.0,
+      "preco": 5939.0,
       "dias": 5
     }
   ],
@@ -111,8 +103,8 @@
   "resumo": {
     "menor": 0.0,
     "maior": 4862.0,
-    "media": 1788.41,
-    "leituras": 29,
+    "media": 1890.87,
+    "leituras": 30,
     "menor_em": "2026-11-25"
   },
   "veredicto": {
@@ -235,6 +227,10 @@
     },
     {
       "data": "2026-12-22",
+      "preco": 4862.0
+    },
+    {
+      "data": "2026-12-23",
       "preco": 4862.0
     }
   ]
